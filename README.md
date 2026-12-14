@@ -5,7 +5,7 @@ To enlarge Chinese Font Size on Game Screen.
 2. Medium font: Change Pixel size from 12x12 to 16x16.
 
 # How to compile:
-1. Download WinLibs Win32 (i686) from https://winlibs.com
+1. Download WinLibs Win32 (i686) from https://winlibs.com or w64devkit from https://github.com/skeeto/w64devkit/releases.
 2. Execute g++.exe -m32 -shared -O2 -static -static-libgcc -static-libstdc++ dllmain.cpp H32GameFunction.cpp TextOut.cpp -o wogcn.dll -luser32
    from command mode.
 
