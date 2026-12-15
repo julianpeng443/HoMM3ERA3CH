@@ -154,7 +154,7 @@ namespace {
         }
     }
 
-    void MakeChar10(int StartY, int StartX, int Surface, const char* HZ, int Color) {
+    void MakeChar12(int StartY, int StartX, int Surface, const char* HZ, int Color) {
         if (F12.empty()) return;
         int ScanlineSize = *reinterpret_cast<int*>(Surface + 0x2C);
         uint16_t Q, W;
