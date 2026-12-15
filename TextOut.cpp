@@ -312,7 +312,7 @@ namespace {
                     }
 
                     if (FontWidth == Font16Width) MakeChar16(cy, cx, Surface, &str[i], Color);
-                    else if (FontWidth == Font11Width) MakeChar10(cy, cx, Surface, &str[i], Color);
+                    else if (FontWidth == Font11Width) MakeChar12(cy, cx, Surface, &str[i], Color);
                     else if (FontWidth == Font24Width) MakeChar24(cy, cx, Surface, &str[i], Color);
 
                     cx += FontWidth;
