@@ -1,6 +1,6 @@
 # Enlarge Chinese Font Size for Heroes of Might and Magic III ERA3
 # Purpose
-To enlarge Chinese Font Size on Game Screen.
+To enlarge Chinese Font Size on the Game Screen.
 1. Small font: Change Pixel size from 10x10 to 12x12.
 2. Medium font: Change Pixel size from 12x12 to 16x16.
 
